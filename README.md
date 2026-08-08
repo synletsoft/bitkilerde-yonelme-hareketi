@@ -1,0 +1,2 @@
+# bitkilerde-yonelme-hareketi
+
